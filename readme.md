@@ -18,15 +18,8 @@ pip install -r requirements.txt
 uvicorn main:app --reload --port 8001
 ```
 
-## API Documentation
 
-Once running, visit:
-- Swagger UI: http://localhost:8001/docs
-- ReDoc: http://localhost:8001/redoc
 
-## Deployment
-
-Deploy to Render.com, Railway, or any Python hosting service.
 
 ## API Endpoints
 
